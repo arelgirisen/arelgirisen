@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Arel
 
-<!--
-**arelgirisen/arelgirisen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student passionate about building real-world software, AI tools, and interactive applications.
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎓 Admission Predictor AI
+AI-powered web app that estimates university admission chances.
+
+🔗 Live Demo: https://admission-predictor-ai.vercel.app
+
+---
+
+### 🏫 University Decision Helper
+Compares universities based on ranking, affordability, career outcomes, and fit.
+
+🔗 Live Demo: https://university-decision-helper.vercel.app
+
+---
+
+### 🎮 Tower Defence Game
+A Python + Pygame strategy game with multiple levels and upgrade systems.
+
+🔗 GitHub Repo: https://github.com/arelgirisen/tower-defence
+
+---
+
+## 💻 Skills
+
+- Python
+- Java
+- JavaScript
+- React
+- HTML / CSS
+- Git / GitHub
+
+## 📈 Interests
+
+Artificial Intelligence, Software Engineering, Game Development, Data Science
+
+## 🎯 Current Goal
+
+Building impactful projects and preparing for top Computer Science programs.
