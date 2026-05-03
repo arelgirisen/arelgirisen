@@ -1,7 +1,6 @@
 # Hi, I'm Arel
 
-Computer Science student passionate about building real-world software, AI tools, and interactive applications.
-
+Prospective Computer Science student with a strong interest in software engineering, artificial intelligence, and game development. Passionate about building real-world applications and designing interactive, scalable systems.
 ## 🚀 Featured Projects
 
 ### 🎓 Admission Predictor AI
@@ -19,7 +18,7 @@ Compares universities based on ranking, affordability, career outcomes, and fit.
 ---
 
 ### 🎮 Tower Defence Game
-A Python + Pygame strategy game with multiple levels and upgrade systems.
+A Python + Pygame strategy game with multiple levels and object-oriented programming, wave management, enemy movement logic, save/load system.
 
 🔗 GitHub Repo: https://github.com/arelgirisen/tower-defence
 
